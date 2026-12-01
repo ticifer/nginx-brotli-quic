@@ -8,15 +8,15 @@
     "sha256": "929f0b20e62879252a15886b06c89f1edef61a363cbd5826fb041080a5e557ae"
   },
   "openssl": {
-    "version": "3.5.9",
-    "sha256": "603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a"
+    "version": "3.5.10",
+    "sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
   },
   "base": "ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b",
   "entrypoint": "ef5a25a6314e652a2dcfbce6074bef729f4d9639",
   "git": {
     "boringssl": {
       "repo": "google/boringssl",
-      "commit": "a003590712db258f80de823b660ee788589c98cf"
+      "commit": "e9c7cc6aa4d3b755410958b2b9432b3e1e770956"
     },
     "ngx_brotli": {
       "repo": "google/ngx_brotli",

@@ -6,11 +6,11 @@
 
 | 标签 | TLS 实现 | Nginx | 镜像大小（未压缩） |
 |---|---|---|---|
-| latest | BoringSSL | 1.30.8 | 93.5 MB |
-| boringssl | BoringSSL | 1.30.8 | 93.5 MB |
-| openssl | OpenSSL 3.5.9 | 1.30.8 | 97.8 MB |
-| 1.30.8-boringssl-20261130-r46389851728 | BoringSSL | 1.30.8 | 93.5 MB |
-| 1.30.8-openssl3.5.9-20261130-r46389851728 | OpenSSL 3.5.9 | 1.30.8 | 97.8 MB |
+| latest | BoringSSL | 1.30.8 | 100.0 MB |
+| boringssl | BoringSSL | 1.30.8 | 100.0 MB |
+| openssl | OpenSSL 3.5.10 | 1.30.8 | 104.3 MB |
+| 1.30.8-boringssl-20261202-r46697462486 | BoringSSL | 1.30.8 | 100.0 MB |
+| 1.30.8-openssl3.5.10-20261202-r46697462486 | OpenSSL 3.5.10 | 1.30.8 | 104.3 MB |
 
 latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 digest。旧历史标签保留；新版本不包含公共示例证书/私钥。
 
@@ -21,6 +21,8 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 <!-- IMAGE_HISTORY:BEGIN -->
 | 历史标签 | Nginx | TLS 实现 | Hub 标签更新时间（东八区） | Digest 前缀 |
 |---|---|---|---|---|
+| `1.30.8-openssl3.5.10-20261202-r46697462486` | 1.30.8 | OpenSSL 3.5.10 | 2026-12-02 01:03 | `sha256:a2aec1f06afc` |
+| `1.30.8-boringssl-20261202-r46697462486` | 1.30.8 | BoringSSL | 2026-12-02 01:03 | `sha256:345387332bde` |
 | `1.30.8-openssl3.5.9-20261130-r46389851728` | 1.30.8 | OpenSSL 3.5.9 | 2026-11-30 17:27 | `sha256:076f5d529c43` |
 | `1.30.8-boringssl-20261130-r46389851728` | 1.30.8 | BoringSSL | 2026-11-30 17:27 | `sha256:562ed3636548` |
 | `1.30.8-openssl3.5.9-20261125-r45585785331` | 1.30.8 | OpenSSL 3.5.9 | 2026-11-25 17:34 | `sha256:c59b5da086df` |
@@ -47,7 +49,7 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 ## 组件与构建
 
 - Nginx 1.30.8 stable，PCRE2 10.49（JIT），Brotli 版本跟随 ngx_brotli 锁定子模块。
-- BoringSSL 提交：a003590712db258f80de823b660ee788589c98cf；另一版本使用 OpenSSL 3.5.9。
+- BoringSSL 提交：e9c7cc6aa4d3b755410958b2b9432b3e1e770956；另一版本使用 OpenSSL 3.5.10。
 - ngx_brotli、ngx-fancyindex、ngx_http_substitutions_filter_module、ngx_cache_purge、ngx_slowfs_cache：版本按仓库 locks/components.json 固定提交。
 - 修复 slowfs 主配置初始化和 cache-purge 私有结构与 Nginx 1.30.6 的兼容性问题。
 - 保留 stub_status、realip、gzip_static、FLV、MP4、addition、debug 支持。
@@ -59,7 +61,7 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 
 | 组件 / 扩展 | BoringSSL 版 | OpenSSL 版 | 用途与启用方式 |
 |---|---|---|---|
-| TLS / SSL | BoringSSL（固定提交） | OpenSSL 3.5.9 LTS | `ssl_certificate` / `ssl_certificate_key`，挂载自己的证书 |
+| TLS / SSL | BoringSSL（固定提交） | OpenSSL 3.5.10 LTS | `ssl_certificate` / `ssl_certificate_key`，挂载自己的证书 |
 | HTTP/2 | 已编译 | 已编译 | `http2 on`；实际请求已验证 |
 | HTTP/3 / QUIC | 已编译 | 已编译 | `listen 443 quic reuseport`、`http3 on`，需开放 UDP；真实 QUIC 请求已验证 |
 | PCRE2 + JIT | 10.49 | 10.49 | 正则表达式引擎；已编译 JIT 支持 |
