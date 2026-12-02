@@ -9,8 +9,8 @@
 | latest | BoringSSL | 1.30.8 | 100.0 MB |
 | boringssl | BoringSSL | 1.30.8 | 100.0 MB |
 | openssl | OpenSSL 3.5.10 | 1.30.8 | 104.3 MB |
-| 1.30.8-boringssl-20261202-r46697462486 | BoringSSL | 1.30.8 | 100.0 MB |
-| 1.30.8-openssl3.5.10-20261202-r46697462486 | OpenSSL 3.5.10 | 1.30.8 | 104.3 MB |
+| 1.30.8-boringssl-20261203-r46983841539 | BoringSSL | 1.30.8 | 100.0 MB |
+| 1.30.8-openssl3.5.10-20261203-r46983841539 | OpenSSL 3.5.10 | 1.30.8 | 104.3 MB |
 
 latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 digest。旧历史标签保留；新版本不包含公共示例证书/私钥。
 
@@ -21,6 +21,8 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 <!-- IMAGE_HISTORY:BEGIN -->
 | 历史标签 | Nginx | TLS 实现 | Hub 标签更新时间（东八区） | Digest 前缀 |
 |---|---|---|---|---|
+| `1.30.8-openssl3.5.10-20261203-r46983841539` | 1.30.8 | OpenSSL 3.5.10 | 2026-12-03 06:25 | `sha256:1c350ef8ff06` |
+| `1.30.8-boringssl-20261203-r46983841539` | 1.30.8 | BoringSSL | 2026-12-03 06:25 | `sha256:d68e9d102b9c` |
 | `1.30.8-openssl3.5.10-20261202-r46697462486` | 1.30.8 | OpenSSL 3.5.10 | 2026-12-02 01:03 | `sha256:a2aec1f06afc` |
 | `1.30.8-boringssl-20261202-r46697462486` | 1.30.8 | BoringSSL | 2026-12-02 01:03 | `sha256:345387332bde` |
 | `1.30.8-openssl3.5.9-20261130-r46389851728` | 1.30.8 | OpenSSL 3.5.9 | 2026-11-30 17:27 | `sha256:076f5d529c43` |
@@ -49,7 +51,7 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 ## 组件与构建
 
 - Nginx 1.30.8 stable，PCRE2 10.49（JIT），Brotli 版本跟随 ngx_brotli 锁定子模块。
-- BoringSSL 提交：e9c7cc6aa4d3b755410958b2b9432b3e1e770956；另一版本使用 OpenSSL 3.5.10。
+- BoringSSL 提交：6f8eec5aa6d62f18398652f030ccbab7f9b8c758；另一版本使用 OpenSSL 3.5.10。
 - ngx_brotli、ngx-fancyindex、ngx_http_substitutions_filter_module、ngx_cache_purge、ngx_slowfs_cache：版本按仓库 locks/components.json 固定提交。
 - 修复 slowfs 主配置初始化和 cache-purge 私有结构与 Nginx 1.30.6 的兼容性问题。
 - 保留 stub_status、realip、gzip_static、FLV、MP4、addition、debug 支持。
