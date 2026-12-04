@@ -11,12 +11,12 @@
     "version": "3.5.10",
     "sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
   },
-  "base": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
+  "base": "ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391",
   "entrypoint": "ef5a25a6314e652a2dcfbce6074bef729f4d9639",
   "git": {
     "boringssl": {
       "repo": "google/boringssl",
-      "commit": "6f8eec5aa6d62f18398652f030ccbab7f9b8c758"
+      "commit": "1008a51a02ec2201d94231580b76781de5dd4eed"
     },
     "ngx_brotli": {
       "repo": "google/ngx_brotli",
