@@ -6,11 +6,11 @@
 
 | 标签 | TLS 实现 | Nginx | 镜像大小（未压缩） |
 |---|---|---|---|
-| latest | BoringSSL | 1.30.8 | 100.0 MB |
-| boringssl | BoringSSL | 1.30.8 | 100.0 MB |
-| openssl | OpenSSL 3.5.10 | 1.30.8 | 104.3 MB |
-| 1.30.8-boringssl-20261207-r47789045936 | BoringSSL | 1.30.8 | 100.0 MB |
-| 1.30.8-openssl3.5.10-20261207-r47789045936 | OpenSSL 3.5.10 | 1.30.8 | 104.3 MB |
+| latest | BoringSSL | 1.30.9 | 100.0 MB |
+| boringssl | BoringSSL | 1.30.9 | 100.0 MB |
+| openssl | OpenSSL 3.5.10 | 1.30.9 | 104.3 MB |
+| 1.30.9-boringssl-20261210-r48574657984 | BoringSSL | 1.30.9 | 100.0 MB |
+| 1.30.9-openssl3.5.10-20261210-r48574657984 | OpenSSL 3.5.10 | 1.30.9 | 104.3 MB |
 
 latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 digest。旧历史标签保留；新版本不包含公共示例证书/私钥。
 
@@ -21,6 +21,8 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 <!-- IMAGE_HISTORY:BEGIN -->
 | 历史标签 | Nginx | TLS 实现 | Hub 标签更新时间（东八区） | Digest 前缀 |
 |---|---|---|---|---|
+| `1.30.9-openssl3.5.10-20261210-r48574657984` | 1.30.9 | OpenSSL 3.5.10 | 2026-12-10 23:04 | `sha256:05692faf9d1f` |
+| `1.30.9-boringssl-20261210-r48574657984` | 1.30.9 | BoringSSL | 2026-12-10 23:04 | `sha256:b27e0ec1f456` |
 | `1.30.8-openssl3.5.10-20261207-r47789045936` | 1.30.8 | OpenSSL 3.5.10 | 2026-12-07 17:26 | `sha256:cdc71ccf14b2` |
 | `1.30.8-boringssl-20261207-r47789045936` | 1.30.8 | BoringSSL | 2026-12-07 17:26 | `sha256:5e8dba5f9234` |
 | `1.30.8-openssl3.5.10-20261204-r47245502295` | 1.30.8 | OpenSSL 3.5.10 | 2026-12-04 09:46 | `sha256:438743c61762` |
@@ -54,8 +56,8 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 
 ## 组件与构建
 
-- Nginx 1.30.8 stable，PCRE2 10.49（JIT），Brotli 版本跟随 ngx_brotli 锁定子模块。
-- BoringSSL 提交：7cab6966a0e9a601555f55ff0d84fc57e10b9c6b；另一版本使用 OpenSSL 3.5.10。
+- Nginx 1.30.9 stable，PCRE2 10.49（JIT），Brotli 版本跟随 ngx_brotli 锁定子模块。
+- BoringSSL 提交：e03ce00244c9e38f60a52245d3c8a4e4669780ea；另一版本使用 OpenSSL 3.5.10。
 - ngx_brotli、ngx-fancyindex、ngx_http_substitutions_filter_module、ngx_cache_purge、ngx_slowfs_cache：版本按仓库 locks/components.json 固定提交。
 - 修复 slowfs 主配置初始化和 cache-purge 私有结构与 Nginx 1.30.6 的兼容性问题。
 - 保留 stub_status、realip、gzip_static、FLV、MP4、addition、debug 支持。
@@ -63,7 +65,7 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 
 ## 组件与扩展支持
 
-本表适用于当前 **Nginx 1.30.8 两种 TLS 版本**。除 TLS 实现不同，其余组件及参数一致。“已编译”不表示默认站点已启用该功能，历史标签需单独检查 `nginx -V`。
+本表适用于当前 **Nginx 1.30.9 两种 TLS 版本**。除 TLS 实现不同，其余组件及参数一致。“已编译”不表示默认站点已启用该功能，历史标签需单独检查 `nginx -V`。
 
 | 组件 / 扩展 | BoringSSL 版 | OpenSSL 版 | 用途与启用方式 |
 |---|---|---|---|

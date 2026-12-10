@@ -1,7 +1,7 @@
 {
   "nginx": {
-    "version": "1.30.8",
-    "sha256": "f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1"
+    "version": "1.30.9",
+    "sha256": "ac9d2bdee6da1f98e12eedf25775048dab2ca2253a4979f54f0402eaaf414039"
   },
   "pcre2": {
     "version": "10.49",
@@ -16,7 +16,7 @@
   "git": {
     "boringssl": {
       "repo": "google/boringssl",
-      "commit": "7cab6966a0e9a601555f55ff0d84fc57e10b9c6b"
+      "commit": "e03ce00244c9e38f60a52245d3c8a4e4669780ea"
     },
     "ngx_brotli": {
       "repo": "google/ngx_brotli",
