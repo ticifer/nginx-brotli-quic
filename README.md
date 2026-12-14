@@ -6,11 +6,11 @@
 
 | 标签 | TLS 实现 | Nginx | 镜像大小（未压缩） |
 |---|---|---|---|
-| latest | BoringSSL | 1.30.9 | 100.0 MB |
-| boringssl | BoringSSL | 1.30.9 | 100.0 MB |
-| openssl | OpenSSL 3.5.10 | 1.30.9 | 104.3 MB |
-| 1.30.9-boringssl-20261210-r48574657984 | BoringSSL | 1.30.9 | 100.0 MB |
-| 1.30.9-openssl3.5.10-20261210-r48574657984 | OpenSSL 3.5.10 | 1.30.9 | 104.3 MB |
+| latest | BoringSSL | 1.30.9 | 103.5 MB |
+| boringssl | BoringSSL | 1.30.9 | 103.5 MB |
+| openssl | OpenSSL 3.5.10 | 1.30.9 | 107.7 MB |
+| 1.30.9-boringssl-20261214-r49318332465 | BoringSSL | 1.30.9 | 103.5 MB |
+| 1.30.9-openssl3.5.10-20261214-r49318332465 | OpenSSL 3.5.10 | 1.30.9 | 107.7 MB |
 
 latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 digest。旧历史标签保留；新版本不包含公共示例证书/私钥。
 
@@ -21,6 +21,8 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 <!-- IMAGE_HISTORY:BEGIN -->
 | 历史标签 | Nginx | TLS 实现 | Hub 标签更新时间（东八区） | Digest 前缀 |
 |---|---|---|---|---|
+| `1.30.9-openssl3.5.10-20261214-r49318332465` | 1.30.9 | OpenSSL 3.5.10 | 2026-12-14 23:16 | `sha256:c993d6f4be81` |
+| `1.30.9-boringssl-20261214-r49318332465` | 1.30.9 | BoringSSL | 2026-12-14 23:16 | `sha256:7cf1247fe1e1` |
 | `1.30.9-openssl3.5.10-20261210-r48574657984` | 1.30.9 | OpenSSL 3.5.10 | 2026-12-10 23:04 | `sha256:05692faf9d1f` |
 | `1.30.9-boringssl-20261210-r48574657984` | 1.30.9 | BoringSSL | 2026-12-10 23:04 | `sha256:b27e0ec1f456` |
 | `1.30.8-openssl3.5.10-20261207-r47789045936` | 1.30.8 | OpenSSL 3.5.10 | 2026-12-07 17:26 | `sha256:cdc71ccf14b2` |
@@ -57,7 +59,7 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 ## 组件与构建
 
 - Nginx 1.30.9 stable，PCRE2 10.49（JIT），Brotli 版本跟随 ngx_brotli 锁定子模块。
-- BoringSSL 提交：e03ce00244c9e38f60a52245d3c8a4e4669780ea；另一版本使用 OpenSSL 3.5.10。
+- BoringSSL 提交：deda5db0cad7695d75ab075cd08b3098a2230186；另一版本使用 OpenSSL 3.5.10。
 - ngx_brotli、ngx-fancyindex、ngx_http_substitutions_filter_module、ngx_cache_purge、ngx_slowfs_cache：版本按仓库 locks/components.json 固定提交。
 - 修复 slowfs 主配置初始化和 cache-purge 私有结构与 Nginx 1.30.6 的兼容性问题。
 - 保留 stub_status、realip、gzip_static、FLV、MP4、addition、debug 支持。
