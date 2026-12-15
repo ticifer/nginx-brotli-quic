@@ -1,5 +1,17 @@
 [
   {
+    "name": "1.30.9-openssl3.5.10-20261216-r49633634969",
+    "digest": "sha256:c9160f979bc3a5f59af09c0b4cec0200d93a27f7217969385f06954510b27827",
+    "last_updated": "2026-12-15T20:03:36.184795Z",
+    "compressed_bytes": 41968861
+  },
+  {
+    "name": "1.30.9-boringssl-20261216-r49633634969",
+    "digest": "sha256:87b5fb9ce725451101cd118ab3a13069e7e1cb55e5cf29259006a9d680bb08ed",
+    "last_updated": "2026-12-15T20:03:28.385912Z",
+    "compressed_bytes": 40645489
+  },
+  {
     "name": "1.30.9-openssl3.5.10-20261214-r49318332465",
     "digest": "sha256:c993d6f4be8172dc762177c4063f53b022911498c65f843ded5e196e1bac90b0",
     "last_updated": "2026-12-14T15:16:27.617262Z",

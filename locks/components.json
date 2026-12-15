@@ -4,8 +4,8 @@
     "sha256": "ac9d2bdee6da1f98e12eedf25775048dab2ca2253a4979f54f0402eaaf414039"
   },
   "pcre2": {
-    "version": "10.49",
-    "sha256": "929f0b20e62879252a15886b06c89f1edef61a363cbd5826fb041080a5e557ae"
+    "version": "10.50",
+    "sha256": "6b82c13aec938cc8187e31d067277160ebd2262524c3ecd2dbf392511d623e4d"
   },
   "openssl": {
     "version": "3.5.10",
@@ -16,7 +16,7 @@
   "git": {
     "boringssl": {
       "repo": "google/boringssl",
-      "commit": "deda5db0cad7695d75ab075cd08b3098a2230186"
+      "commit": "4cda94b71887520f33d224d29c811e473ce679fd"
     },
     "ngx_brotli": {
       "repo": "google/ngx_brotli",

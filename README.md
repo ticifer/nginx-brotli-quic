@@ -9,8 +9,8 @@
 | latest | BoringSSL | 1.30.9 | 103.5 MB |
 | boringssl | BoringSSL | 1.30.9 | 103.5 MB |
 | openssl | OpenSSL 3.5.10 | 1.30.9 | 107.7 MB |
-| 1.30.9-boringssl-20261214-r49318332465 | BoringSSL | 1.30.9 | 103.5 MB |
-| 1.30.9-openssl3.5.10-20261214-r49318332465 | OpenSSL 3.5.10 | 1.30.9 | 107.7 MB |
+| 1.30.9-boringssl-20261216-r49633634969 | BoringSSL | 1.30.9 | 103.5 MB |
+| 1.30.9-openssl3.5.10-20261216-r49633634969 | OpenSSL 3.5.10 | 1.30.9 | 107.7 MB |
 
 latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 digest。旧历史标签保留；新版本不包含公共示例证书/私钥。
 
@@ -21,6 +21,8 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 <!-- IMAGE_HISTORY:BEGIN -->
 | 历史标签 | Nginx | TLS 实现 | Hub 标签更新时间（东八区） | Digest 前缀 |
 |---|---|---|---|---|
+| `1.30.9-openssl3.5.10-20261216-r49633634969` | 1.30.9 | OpenSSL 3.5.10 | 2026-12-16 04:03 | `sha256:c9160f979bc3` |
+| `1.30.9-boringssl-20261216-r49633634969` | 1.30.9 | BoringSSL | 2026-12-16 04:03 | `sha256:87b5fb9ce725` |
 | `1.30.9-openssl3.5.10-20261214-r49318332465` | 1.30.9 | OpenSSL 3.5.10 | 2026-12-14 23:16 | `sha256:c993d6f4be81` |
 | `1.30.9-boringssl-20261214-r49318332465` | 1.30.9 | BoringSSL | 2026-12-14 23:16 | `sha256:7cf1247fe1e1` |
 | `1.30.9-openssl3.5.10-20261210-r48574657984` | 1.30.9 | OpenSSL 3.5.10 | 2026-12-10 23:04 | `sha256:05692faf9d1f` |
@@ -58,8 +60,8 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 
 ## 组件与构建
 
-- Nginx 1.30.9 stable，PCRE2 10.49（JIT），Brotli 版本跟随 ngx_brotli 锁定子模块。
-- BoringSSL 提交：deda5db0cad7695d75ab075cd08b3098a2230186；另一版本使用 OpenSSL 3.5.10。
+- Nginx 1.30.9 stable，PCRE2 10.50（JIT），Brotli 版本跟随 ngx_brotli 锁定子模块。
+- BoringSSL 提交：4cda94b71887520f33d224d29c811e473ce679fd；另一版本使用 OpenSSL 3.5.10。
 - ngx_brotli、ngx-fancyindex、ngx_http_substitutions_filter_module、ngx_cache_purge、ngx_slowfs_cache：版本按仓库 locks/components.json 固定提交。
 - 修复 slowfs 主配置初始化和 cache-purge 私有结构与 Nginx 1.30.6 的兼容性问题。
 - 保留 stub_status、realip、gzip_static、FLV、MP4、addition、debug 支持。
@@ -74,7 +76,7 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 | TLS / SSL | BoringSSL（固定提交） | OpenSSL 3.5.10 LTS | `ssl_certificate` / `ssl_certificate_key`，挂载自己的证书 |
 | HTTP/2 | 已编译 | 已编译 | `http2 on`；实际请求已验证 |
 | HTTP/3 / QUIC | 已编译 | 已编译 | `listen 443 quic reuseport`、`http3 on`，需开放 UDP；真实 QUIC 请求已验证 |
-| PCRE2 + JIT | 10.49 | 10.49 | 正则表达式引擎；已编译 JIT 支持 |
+| PCRE2 + JIT | 10.50 | 10.50 | 正则表达式引擎；已编译 JIT 支持 |
 | ngx_brotli / Brotli | 随锁定子模块 | 同左 | 动态压缩与 `.br` 文件；`brotli on` / `brotli_static on` |
 | Gzip / gzip_static | 已编译 | 已编译 | 动态 gzip 默认开启；预压缩文件需 `gzip_static on` |
 | ngx-fancyindex | 已编译 | 同左 | 目录索引，按站点配置 `fancyindex on`；已验证 |
