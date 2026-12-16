@@ -6,11 +6,11 @@
 
 | 标签 | TLS 实现 | Nginx | 镜像大小（未压缩） |
 |---|---|---|---|
-| latest | BoringSSL | 1.30.9 | 103.5 MB |
-| boringssl | BoringSSL | 1.30.9 | 103.5 MB |
-| openssl | OpenSSL 3.5.10 | 1.30.9 | 107.7 MB |
-| 1.30.9-boringssl-20261216-r49633634969 | BoringSSL | 1.30.9 | 103.5 MB |
-| 1.30.9-openssl3.5.10-20261216-r49633634969 | OpenSSL 3.5.10 | 1.30.9 | 107.7 MB |
+| latest | BoringSSL | 1.30.9 | 93.6 MB |
+| boringssl | BoringSSL | 1.30.9 | 93.6 MB |
+| openssl | OpenSSL 3.5.10 | 1.30.9 | 97.8 MB |
+| 1.30.9-boringssl-20261216-r49791747177 | BoringSSL | 1.30.9 | 93.6 MB |
+| 1.30.9-openssl3.5.10-20261216-r49791747177 | OpenSSL 3.5.10 | 1.30.9 | 97.8 MB |
 
 latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 digest。旧历史标签保留；新版本不包含公共示例证书/私钥。
 
@@ -21,6 +21,8 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 <!-- IMAGE_HISTORY:BEGIN -->
 | 历史标签 | Nginx | TLS 实现 | Hub 标签更新时间（东八区） | Digest 前缀 |
 |---|---|---|---|---|
+| `1.30.9-openssl3.5.10-20261216-r49791747177` | 1.30.9 | OpenSSL 3.5.10 | 2026-12-16 20:06 | `sha256:d940dd2e4a73` |
+| `1.30.9-boringssl-20261216-r49791747177` | 1.30.9 | BoringSSL | 2026-12-16 20:06 | `sha256:15da8714ee27` |
 | `1.30.9-openssl3.5.10-20261216-r49633634969` | 1.30.9 | OpenSSL 3.5.10 | 2026-12-16 04:03 | `sha256:c9160f979bc3` |
 | `1.30.9-boringssl-20261216-r49633634969` | 1.30.9 | BoringSSL | 2026-12-16 04:03 | `sha256:87b5fb9ce725` |
 | `1.30.9-openssl3.5.10-20261214-r49318332465` | 1.30.9 | OpenSSL 3.5.10 | 2026-12-14 23:16 | `sha256:c993d6f4be81` |
@@ -61,7 +63,7 @@ latest 当前指向 BoringSSL 版本。生产环境建议固定版本标签或 d
 ## 组件与构建
 
 - Nginx 1.30.9 stable，PCRE2 10.50（JIT），Brotli 版本跟随 ngx_brotli 锁定子模块。
-- BoringSSL 提交：4cda94b71887520f33d224d29c811e473ce679fd；另一版本使用 OpenSSL 3.5.10。
+- BoringSSL 提交：be872851b9e047f7ce775481d96454f66ac22f63；另一版本使用 OpenSSL 3.5.10。
 - ngx_brotli、ngx-fancyindex、ngx_http_substitutions_filter_module、ngx_cache_purge、ngx_slowfs_cache：版本按仓库 locks/components.json 固定提交。
 - 修复 slowfs 主配置初始化和 cache-purge 私有结构与 Nginx 1.30.6 的兼容性问题。
 - 保留 stub_status、realip、gzip_static、FLV、MP4、addition、debug 支持。
