@@ -16,7 +16,7 @@
   "git": {
     "boringssl": {
       "repo": "google/boringssl",
-      "commit": "f825229291043d674fffa6bad2086ebdc2a0b936"
+      "commit": "f24cd3cd5e22fcfda0080cfe2da127db5b26e8d3"
     },
     "ngx_brotli": {
       "repo": "google/ngx_brotli",

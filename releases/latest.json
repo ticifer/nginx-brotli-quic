@@ -1,10 +1,10 @@
 {
   "tags": {
-    "1.30.9-boringssl-20261221-r50745543700": "sha256:03c0fdbe7ad8e60c74f50ed33128926ff701fde3df6de71bafb333979f9daa5c",
-    "1.30.9-openssl3.5.10-20261221-r50745543700": "sha256:080c2ee5b27f0b84b5c3338b986dbab8f0af8f6117a1108653732bf2ac10ca12",
-    "boringssl": "sha256:03c0fdbe7ad8e60c74f50ed33128926ff701fde3df6de71bafb333979f9daa5c",
-    "openssl": "sha256:080c2ee5b27f0b84b5c3338b986dbab8f0af8f6117a1108653732bf2ac10ca12",
-    "latest": "sha256:03c0fdbe7ad8e60c74f50ed33128926ff701fde3df6de71bafb333979f9daa5c"
+    "1.30.9-boringssl-20261228-r52249674274": "sha256:129992f875ceb5d48429fc7d5d1577f5b219370ca92fb1cf22150a947c0d93f7",
+    "1.30.9-openssl3.5.10-20261228-r52249674274": "sha256:4f0d293090b3a895da38a3028af042861bf71026960ad1ca0bc4a28ddd2eedb8",
+    "boringssl": "sha256:129992f875ceb5d48429fc7d5d1577f5b219370ca92fb1cf22150a947c0d93f7",
+    "openssl": "sha256:4f0d293090b3a895da38a3028af042861bf71026960ad1ca0bc4a28ddd2eedb8",
+    "latest": "sha256:129992f875ceb5d48429fc7d5d1577f5b219370ca92fb1cf22150a947c0d93f7"
   },
   "components": {
     "nginx": {
@@ -24,7 +24,7 @@
     "git": {
       "boringssl": {
         "repo": "google/boringssl",
-        "commit": "f825229291043d674fffa6bad2086ebdc2a0b936"
+        "commit": "f24cd3cd5e22fcfda0080cfe2da127db5b26e8d3"
       },
       "ngx_brotli": {
         "repo": "google/ngx_brotli",
